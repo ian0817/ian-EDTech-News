@@ -6294,6 +6294,31 @@
       }
     },
     {
+      "id": "tipo-M655763",
+      "title": "環景影像虛擬實境之臨床技能教學系統\nHYBRID CLINICAL SKILLS TRAINING SYSTEM USING SPHERICAL VIDEO-BASED VIRTUAL REALITY (SVVR) TECHNOLOGY",
+      "patentNumber": "M655763",
+      "filingDate": "2023-11-20",
+      "publicationDate": "2024-05-21",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M655763",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "黃馨",
+        "黃國禎",
+        "張韶宸"
+      ],
+      "abstract": "本揭露係一種環景影像虛擬實境之臨床技能教學系統，包含虛擬實境裝置、虛擬實境模組、線上學習模組、教材資料庫，其中教材資料庫設置於線上學習模組中，使用者藉由操控虛擬實境裝置，產生通信連結至虛擬實境模組，並和線上學習模組形成互動。\nThe present disclosure is a hybrid clinical skills training system using spherical video-based virtual reality technology, including a virtual reality device, a virtual reality module, an online learning module, and a teaching material database. The teaching material database is set in the online learning module. The user controls the virtual reality device to generate a communication link to the virtual reality module and interact with the online learning module.",
+      "classifications": [],
+      "matchedKeywords": [
+        "教學系統"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-11-27T01:02:11.277Z"
+    },
+    {
       "id": "tipo-M654914",
       "title": "證照規劃互動系統\nCERTIFICATES PLANNING SYSTEM",
       "patentNumber": "M654914",
@@ -10967,6 +10992,29 @@
       "scrapedAt": "2026-05-25T03:54:06.305Z"
     },
     {
+      "id": "tipo-I684159",
+      "title": "用於互動式線上教學的即時監控方法",
+      "patentNumber": "I684159",
+      "filingDate": "2018-03-20",
+      "publicationDate": "2020-02-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I684159",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "楊正大"
+      ],
+      "abstract": "一種用於互動式線上教學的即時監控方法，藉由一伺服端及經由一通訊網路連接該伺服端且分別呈現授課內容給一授課者與一學員的一授課端與一學員端來執行。該授課端持續將藉由拍攝該授課者所在空間所獲得的一影像資料即時傳送至該伺服端，以使該伺服端將該影像資料傳送至該學員端以供其顯示。該伺服端在根據該影像資料判定出該影像含有一對應於該授課者胸部以上部位的影像部分且判定出該授課者臉部的表情/位置/動作或該授課者下巴至前胸的部分匹配於一預定情況時，經由該通訊網路傳送一相關於該預定情況的通知訊息至該授課端以供其顯示。",
+      "classifications": [],
+      "matchedKeywords": [
+        "教學系統"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-11-27T01:02:11.283Z"
+    },
+    {
       "id": "tipo-I684139",
       "title": "基於自動學習的基地台異常之預測的系統與方法\nSYSTEM AND METHOD OF LEARNING-BASED PREDICTION FOR ANOMALIES WITHIN A BASE STATION",
       "patentNumber": "I684139",
@@ -15084,9 +15132,9 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-11-25T01:06:41.267Z",
+  "updatedAt": "2026-11-27T01:06:14.881Z",
   "sources": {
-    "tipo": 1
+    "tipo": 2
   },
   "months": [
     "2026-11",
@@ -15258,5 +15306,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 465
+  "total": 467
 }
