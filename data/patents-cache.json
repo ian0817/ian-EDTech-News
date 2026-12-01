@@ -1,6 +1,29 @@
 {
   "patents": [
     {
+      "id": "tipo-I948661",
+      "title": "智能AI理財互動學習系統與方法\nARTIFICIAL INTELLIGENCE FINANCIAL MANAGEMENT INTERACTIVE LEARNING SYSTEM AND METHOD",
+      "patentNumber": "I948661",
+      "filingDate": "2025-11-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I948661",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "沈劍虹"
+      ],
+      "abstract": "一種智能AI理財互動學習系統，其藉由主控伺服器之第一傳輸單元接收使用者裝置所傳送的信號，再利用隨機數值產生單元根據信號產生隨機數值。接著理財事件單元根據隨機數值自第一儲存單元取得對應的理財問題組，並根據理財問題組產生事件信號，再藉由第一傳輸單元將事件信號傳送至使用者裝置，接著根據第一傳輸單元接收使用者裝置所傳送的信號，將理財問題組內其中一個理財問題傳送至問答伺服器。問答伺服器會根據理財問題回傳理財問題解析文本，理財事件單元再根據理財問題解析文本產生事件解析信號，再將事件解析信號傳送至使用者裝置。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-01T01:02:16.831Z"
+    },
+    {
       "id": "tipo-M690016",
       "title": "教育智能體協作系統",
       "patentNumber": "M690016",
@@ -47,6 +70,29 @@
       "scrapedAt": "2026-11-21T01:26:59.907Z"
     },
     {
+      "id": "tipo-I946328",
+      "title": "人工智慧輔助之引子設計系統及人工智慧輔助之引子設計方法\nAI-ASSISTED PRIMER DESIGN SYSTEM AND AI-ASSISTED PRIMER DESIGN METHOD",
+      "patentNumber": "I946328",
+      "filingDate": "2026-04-15",
+      "publicationDate": "2026-11-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I946328",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "陳燕麟"
+      ],
+      "abstract": "本揭露公開了一種人工智慧輔助之引子設計系統，包括：輸入模組，配置為接收目標基因之染色體座標；資料擷取模組，配置為根據染色體座標，自參考基因組擷取核苷酸序列；引子生成模組，配置為產生多組候選引子對；特徵生成模組，配置為產生各候選引子對之特徵向量；機器學習模組，配置為將特徵向量輸入機器學習模型，以產生機器學習預測分數；瓦片式重疊覆蓋模組，配置為建立複數個擴增區段；引子選擇及最適化模組，配置為根據各候選引子對之機器學習預測分數及擴增區段，選出引子組合；輸出模組，配置為輸出引子組合以作為引子套組；以及處理器，連接於前述模組，配置為控制前述模組之運作。本揭露還公開了一種人工智慧輔助之引子設計方法。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習分析"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-01T01:03:43.228Z"
+    },
+    {
       "id": "tipo-M689601",
       "title": "自動化出題系統",
       "patentNumber": "M689601",
@@ -68,6 +114,30 @@
       ],
       "status": "核准",
       "scrapedAt": "2026-11-11T01:01:40.330Z"
+    },
+    {
+      "id": "tipo-M689338",
+      "title": "多模態互動聊天機器人裝置",
+      "patentNumber": "M689338",
+      "filingDate": "2026-08-10",
+      "publicationDate": "2026-11-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M689338",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "黃瀚諄",
+        "陳宏莉"
+      ],
+      "abstract": "一種多模態互動聊天機器人裝置，其包含一聊天機器人伺服單元、一影片推播模組、一觸發問答模組以及一後端資料庫單元，該聊天機器人伺服單元包括一處理模組及一通訊介面模組，該影片推播模組經由該通訊介面模組派送一易讀導引影音，該觸發問答模組於該易讀導引影音播放完畢或接收到一播放回饋訊號時即時發送一問答訊息，該後端資料庫單元之闖關積分模組接收一作答訊號並參照一題庫資料庫元件比對運算出一得分資料，藉此建構低摩擦認知強化環路並顯著提升學習專注力與記憶留存率。",
+      "classifications": [],
+      "matchedKeywords": [
+        "數位學習"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-01T01:00:17.235Z"
     },
     {
       "id": "tipo-I944403",
@@ -15132,11 +15202,12 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-11-27T01:06:14.881Z",
+  "updatedAt": "2026-12-01T01:05:30.311Z",
   "sources": {
-    "tipo": 2
+    "tipo": 3
   },
   "months": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
@@ -15306,5 +15377,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 467
+  "total": 470
 }
