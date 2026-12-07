@@ -1117,6 +1117,29 @@
       "scrapedAt": "2026-07-14T01:03:00.290Z"
     },
     {
+      "id": "tipo-M684926",
+      "title": "輔助專注學習番茄時鐘\nPomodoro technique clock for focused learning",
+      "patentNumber": "M684926",
+      "filingDate": "2026-04-01",
+      "publicationDate": "2026-07-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M684926",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "吳東政"
+      ],
+      "abstract": "本創作係一種輔助專注學習番茄時鐘，其包含殼體、電控模組、模式設定模組、感知模組、輸出模組及數據收集模組。藉此，可利用模式設定模組選用不同之專注場景進行所需作業時間之計時管理，且配合感知模組於專注學習或是工作過程中感知使用者身體姿態、學習環境是否過於悶熱以及學習環境是否過於吵雜進行評估，而由輸出模組輸出相關之警示提醒，並可由感知模組感知人體專注狀態後藉由數據收集模組分析使用者之專注狀態，而達到具有精準計時、健康防護、提升專注效率以及可適用於各式專注學習場景之功效。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-07T01:17:14.241Z"
+    },
+    {
       "id": "tipo-M685013",
       "title": "多種語言學習裝置",
       "patentNumber": "M685013",
@@ -6389,6 +6412,31 @@
       "scrapedAt": "2026-11-27T01:02:11.277Z"
     },
     {
+      "id": "tipo-I840640",
+      "title": "半監督學習系統及半監督學習方法\nSEMI-SUPERVISED LEARNING SYSTEM AND SEMI-SUPERVISED LEARNING METHOD",
+      "patentNumber": "I840640",
+      "filingDate": "2020-12-25",
+      "publicationDate": "2024-05-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I840640",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "黃詠舜",
+        "蘇育正",
+        "張晉維"
+      ],
+      "abstract": "一種半監督學習方法，包括：取得一或多個源域的源域資料及一目標域的目標域資料；使用該源域資料及該目標域資料以訓練一特徵萃取模型；利用一域判別模型、一任務模型及一半監督學習機制以分別計算該特徵萃取模型之域判別損失函數、任務損失函數及半監督損失函數；依據該域判別損失函數、該任務損失函數及該半監督損失函數以計算一總損失函數，並依據該總損失函數以更新該特徵萃取模型、任務模型與域判別模型之權重；以及因應於整體模型滿足模型收斂條件，結束整體模型之訓練過程。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
+    },
+    {
       "id": "tipo-M654914",
       "title": "證照規劃互動系統\nCERTIFICATES PLANNING SYSTEM",
       "patentNumber": "M654914",
@@ -11248,6 +11296,31 @@
       "scrapedAt": "2026-09-12T02:02:25.709Z"
     },
     {
+      "id": "tipo-I679507",
+      "title": "以等效輪廓誤差控制雙軸工具機的學習系統及方法",
+      "patentNumber": "I679507",
+      "filingDate": "2018-10-23",
+      "publicationDate": "2019-12-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I679507",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "陳世樂",
+        "李慧睿",
+        "陳鵬升"
+      ],
+      "abstract": "本發明係關於一種以等效輪廓誤差控制雙軸工具機的學習系統及方法，係主要對旋轉軸及進給軸之輸入命令進行修正，使其輪廓誤差降低。學習控制目標為以路徑方程式為基礎之等效輪廓誤差模型。本技術在不改變一般控制器之回授控制的前提下，在閉迴路系統外部加入學習控制的功能。換言之，利用前一次加工的等效輪廓誤差來修正下一次加工的輸入命令訊號，使得系統性能再提升，達到加工精度提升的目的。此外，在學習控制技術的操作部分，等效輪廓誤差的計算需要事先知道路徑方程式，透過對G-code檔進行解譯分析，自動產生相對應的路徑方程式，使得整個系統可以自動化地操作。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
+    },
+    {
       "id": "tipo-I679620",
       "title": "動態劇情導向的數位語言教學的方法及系統",
       "patentNumber": "I679620",
@@ -11296,6 +11369,29 @@
       ],
       "status": "核准",
       "scrapedAt": "2026-09-12T02:02:25.709Z"
+    },
+    {
+      "id": "tipo-M587340",
+      "title": "行動式語言學習系統\nMobile language learning system",
+      "patentNumber": "M587340",
+      "filingDate": "2019-05-07",
+      "publicationDate": "2019-12-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M587340",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "黃心慧"
+      ],
+      "abstract": "本創作行動式語言學習系統包含一行動裝置及一伺服器，該行動裝置包括一定位單元及一應用程式單元，該定位單元用於定位該行動裝置所在地並發送指定地點訊號，該應用程式單元用於顯示訊號並供使用者互動操作，該伺服器包括一與該行動裝置訊號連接的收發器、一連接該收發器的分析單元，及一資料庫，該收發器接收指定地點訊號並傳送至該分析單元，該分析單元根據指定地點訊號自該資料庫提取對應的指定單字訊號，並透過該收發器傳送至該行動裝置的應用程式單元，該應用程式單元用於顯示指定單字訊號，讓使用者於多樣化的地點與環境中可以自動地取得相關的單字，得以兼備讀萬卷書與行萬里路的優勢，確實達成有效地讓使用者全面且深入地習得語言的目的。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
     },
     {
       "id": "tipo-M587069",
@@ -11506,6 +11602,84 @@
       ],
       "status": "消滅",
       "scrapedAt": "2026-05-25T03:51:58.900Z"
+    },
+    {
+      "id": "tipo-M583602",
+      "title": "產業英語職能評估與終身學習系統\nIndustrial English competency assessment and lifetime learning system",
+      "patentNumber": "M583602",
+      "filingDate": "2019-03-29",
+      "publicationDate": "2019-09-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M583602",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "藍夏萍",
+        "陳彥廷",
+        "王靖欣",
+        "宋文財"
+      ],
+      "abstract": "本創作提供一種產業英語職能評估與終身學習系統，其包含：一資料庫、一資訊模組及一評量模組，資料庫具有複數職業項目及對應各職業項目之複數英語題庫；資訊模組接收使用者選擇其中一職業項目，且接收對應英語題庫所輸入一答案資訊；評量模組具有對應各英語題庫之一解答資訊及一能力量表，評量模組根據答案資訊與解答資訊，計算出一英語程度結果，並將英語程度結果對應能力量表，取得一精進資訊，評量模組根據精進資訊選取符合英語程度之英語題庫，以提供使用者學習；藉此，將職場實際應用之英語能力建構於資料庫，提供實際英語評估與學習應用。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
+    },
+    {
+      "id": "tipo-M583601",
+      "title": "華語職能評估與學習系統\nMandarin competency assessment and learning system",
+      "patentNumber": "M583601",
+      "filingDate": "2019-03-29",
+      "publicationDate": "2019-09-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M583601",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "藍夏萍",
+        "戴宣毓",
+        "王靖欣",
+        "宋文財"
+      ],
+      "abstract": "本創作提供一種華語職能評估與學習系統，其包含：一華語資料庫、一處理模組及一評估模組，華語資料庫具有複數職業類別及對應各職業類別之複數華語題庫；處理模組接收使用者選擇其中一職業類別，且接收對應華語題庫所輸入一答案資訊；評估模組具有對應各華語題庫之一解答資訊及一能力量表，評估模組根據答案資訊與解答資訊，計算出一華語程度結果，並將華語程度結果對應能力量表，取得一精進資訊，評估模組根據精進資訊選取符合華語程度之華語題庫，以提供使用者學習；藉此，將職場實際應用之華語能力建構於華語資料庫，提供實際華語評估與學習應用。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
+    },
+    {
+      "id": "tipo-I671693",
+      "title": "行為分析學習系統及方法\nA SYSTEM AND A METHOD FOR ANALYSISING AND LEARNING BEHAVIORS",
+      "patentNumber": "I671693",
+      "filingDate": "2015-12-28",
+      "publicationDate": "2019-09-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I671693",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "陸欣",
+        "張歡歡",
+        "劉學順",
+        "張玉勇"
+      ],
+      "abstract": "一種行為分析學習系統及方法，應用於一伺服器中，所述伺服器與複數採集終端進行通訊。所述系統包括：關聯模組，用於建立一關聯表，所述關聯表包括複數關聯集群，所述關聯集群包括複數採集終端之間的關聯；獲取模組，用於獲取每一採集終端採集到的資料；分析模組，用於對每一關聯集群中的採集終端採集到的資料進行分析並確定該關聯集群中的觸發條件及觸發結果；學習模組，用於當一關聯集群中的採集終端採集到的資料符合該關聯集群中的一觸發條件時，根據該觸發條件對應的觸發結果提供一指導建議。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-07T01:17:14.244Z"
     },
     {
       "id": "tipo-201928909",
@@ -15251,9 +15425,9 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-04T07:36:47.826Z",
+  "updatedAt": "2026-12-07T02:20:03.288Z",
   "sources": {
-    "tipo": 1
+    "tipo": 7
   },
   "months": [
     "2026-12",
@@ -15342,6 +15516,7 @@
     "2019-12",
     "2019-11",
     "2019-10",
+    "2019-09",
     "2019-07",
     "2019-06",
     "2019-05",
@@ -15427,5 +15602,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 472
+  "total": 479
 }
