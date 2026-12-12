@@ -7458,6 +7458,31 @@
       "scrapedAt": "2026-05-25T03:51:58.900Z"
     },
     {
+      "id": "tipo-I799356",
+      "title": "使用深度學習之藝術學習系統及其方法\nART LEARNING SYSTEM AND METHOD USING DEEP LEARNING",
+      "patentNumber": "I799356",
+      "filingDate": "2022-10-28",
+      "publicationDate": "2023-04-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I799356",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "邱敏棋",
+        "李建輝",
+        "徐豐明"
+      ],
+      "abstract": "本發明揭露一種使用深度學習之藝術學習系統及其方法，此系統係執行於一電腦主機上，並由此電腦主機執行以下模組。模型建立模組係針對至少一繪畫藝術類別之複數個藝術特徵值進行訓練及測試，進而產生一深度學習模型。作品上傳模組係用以上傳一繪畫作品至深度學習模型以進行處理，進而產生一運算結果，其中此運算結果包含繪畫作品符合所述至少一繪畫藝術類別之複數個藝術特徵值之一命中率。作品回饋模組係用以輸出此運算結果，當命中率高於一第一門檻值時，作品回饋模組係產出一第一動畫，而當命中率低於一第二門檻值時，作品回饋模組係產生一第二動畫。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-12T03:50:27.509Z"
+    },
+    {
       "id": "tipo-I798673",
       "title": "語言學習內容的編撰系統及方法\nCOMPILING SYSTEM AND METHOD OF LANGUAGE LEARNING CONTENT",
       "patentNumber": "I798673",
@@ -11040,6 +11065,52 @@
       "scrapedAt": "2026-05-25T03:54:28.856Z"
     },
     {
+      "id": "tipo-I690861",
+      "title": "分散式深度學習系統及方法\nSYSTEM AND METHOD OF DISTRIBUTED DEEP LEARNING SYSTEM",
+      "patentNumber": "I690861",
+      "filingDate": "2019-08-21",
+      "publicationDate": "2020-04-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I690861",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "王紹睿"
+      ],
+      "abstract": "本發明提供一種分散式深度學習系統及方法。所述系統包括第一本地端節點、雲端代碼庫及第二本地端節點。第一本地端節點包括原始資料、對應於原始資料的資料標籤及私密金鑰，且第一本地端節點經配置以：求得原始資料的梯度資料；基於同態加密技術將梯度資料加密為密文資料；使用私密金鑰對資料標籤進行簽章運算，以取得資料標籤的數位簽章。雲端代碼庫接收第一本地端節點的資料標籤及數位簽章，並在驗證數位簽章之後，將對應於資料標籤的代碼回傳至第一本地端節點。第二本地端節點從第一本地端節點接收密文資料及對應於資料標籤的代碼，並據以進行深度學習運算。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-12T01:48:35.878Z"
+    },
+    {
+      "id": "tipo-I690907",
+      "title": "學習支援系統、方法及程式",
+      "patentNumber": "I690907",
+      "filingDate": "2017-11-30",
+      "publicationDate": "2020-04-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I690907",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "松井秀幸"
+      ],
+      "abstract": "提供一種學習支援系統，方法及程式，其係根據使用者所學習的語句之相對於母語的語言上的類似度，來決定下一次應該學習的特定時間，針對使用者所學習的每一個語句，提供在適合的時期反復學習的機會，提高外語學習的效果。具備：母語設定手段(131)，其係設定使用者的母語；學習語句記憶部(112)，其係將使用者所學習的語句資訊和學習程度一起記憶；特定時間計算手段(103)，其係根據使用者所學習的語句資訊之相對於母語的語言上的類似度，計算特定時間；記憶控制手段(104)，其係將被學習語句記憶部(112)記憶的學習程度，在未完成學習的場合下記憶為第1記憶樣態，在完成學習的場合下記憶為第2記憶樣態，在完成學習後經過了前述特定時間的場合下，再一次記憶為第1記憶樣態；以及輸出手段(14)，其係將使用者所學習的語句資訊，以對應被學習語句記憶部(112)記憶著的記憶樣態來輸出。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "消滅",
+      "scrapedAt": "2026-12-12T03:50:27.510Z"
+    },
+    {
       "id": "tipo-202009893",
       "title": "智慧型錄播互動教學教室系統及其操作方法\nSMART RECORDABLE INTERACTIVE CLASSROOM SYSTEM AND OPERATION METHOD THEREOF",
       "patentNumber": "202009893",
@@ -14491,6 +14562,29 @@
       "scrapedAt": "2026-05-25T03:52:31.401Z"
     },
     {
+      "id": "tipo-I390473",
+      "title": "資訊安全防護之教學平台",
+      "patentNumber": "I390473",
+      "filingDate": "2009-05-08",
+      "publicationDate": "2013-03-21",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I390473",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "曾信田"
+      ],
+      "abstract": "本發明係提供一種資訊安全防護之教學平台，係由一平台登入介面提供至少一使用者(如：學員)及一管理者(如：教師)分別登入該教學平台，使該等使用者可藉由該教學平台內之至少一遊戲關卡進行資訊安全防護課程學習，並由一即時監控模組隨時監控該等使用者的學習行為，以及讓該管理者可藉由一管理分析模組進行教材編輯、平台維護與了解該等使用者之學習行為，藉以取代習用技術複雜又不實用之密碼學。",
+      "classifications": [],
+      "matchedKeywords": [
+        "教學平台"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-12T01:48:26.432Z"
+    },
+    {
       "id": "tipo-I385610",
       "title": "課程教學雙向評量方法及其系統與電腦可讀取記錄媒體",
       "patentNumber": "I385610",
@@ -15425,9 +15519,9 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-07T02:20:03.288Z",
+  "updatedAt": "2026-12-12T04:51:07.577Z",
   "sources": {
-    "tipo": 7
+    "tipo": 4
   },
   "months": [
     "2026-12",
@@ -15572,6 +15666,7 @@
     "2013-07",
     "2013-06",
     "2013-04",
+    "2013-03",
     "2013-02",
     "2013-01",
     "2012-11",
@@ -15602,5 +15697,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 479
+  "total": 483
 }
