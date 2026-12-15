@@ -6723,6 +6723,31 @@
       "scrapedAt": "2026-05-25T03:54:40.915Z"
     },
     {
+      "id": "tipo-I831016",
+      "title": "機器學習方法、機器學習系統以及非暫態電腦可讀取媒體\nMACHINE LEARNING METHOD, MACHINE LEARNING SYSTEM AND NON-TRANSITORY COMPUTER-READABLE STORAGE MEDIUM",
+      "patentNumber": "I831016",
+      "filingDate": "2021-06-04",
+      "publicationDate": "2024-02-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I831016",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "陳智暘",
+        "張哲瀚",
+        "張智威"
+      ],
+      "abstract": "一種機器學習方法包含下列步驟：(a)取得超參數以及超網路參數的初始值；(b)根據超參數以及超網路參數產生第一分類模型參數，基於第一分類模型參數針對訓練樣本的分類結果更新超網路參數；(c)根據超參數以及更新後的超網路參數產生第二分類模型參數，基於第二分類模型參數針對驗證樣本的分類結果更新超參數；以及(d)重複步驟(b)與(c)以更新超網路參數以及超參數。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-15T01:02:25.079Z"
+    },
+    {
       "id": "tipo-M650778",
       "title": "教育培訓系統\nEducation and training system",
       "patentNumber": "M650778",
@@ -6744,6 +6769,31 @@
       ],
       "status": "核准",
       "scrapedAt": "2026-05-25T03:51:58.900Z"
+    },
+    {
+      "id": "tipo-I828687",
+      "title": "控制裝置、控制系統、控制方法、記錄媒體及機械學習裝置\nCONTROL DEVICE, CONTROL SYSTEM, CONTROL METHOD, RECORDING MEDIUM AND MACHINE LEARNING DEVICE",
+      "patentNumber": "I828687",
+      "filingDate": "2019-05-03",
+      "publicationDate": "2024-01-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I828687",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "舞鴫恵治",
+        "杉浦哲郎",
+        "塩川篤志"
+      ],
+      "abstract": "本發明提供一種控制裝置、控制系統、控制方法、記錄媒體以及機械學習裝置，該控制裝置對包含馬達的對象真空泵進行控制，該控制裝置係具備：決定部，係利用對象真空泵或其它真空泵的過去的停止程序時的至少一個對象狀態量，來決定該停止程序時的對象狀態量的正常變動範圍或正常時間變動舉動，其中，該對象狀態量是根據真空泵的停止程序時的負載而變動的狀態量；及控制部，係對馬達進行控制；控制部將對象真空泵的停止程序時的對象狀態量與正常變動範圍或正常時間變動舉動進行比較，並根據比較結果變更停止程序中的馬達的控制方法。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-15T01:02:25.086Z"
     },
     {
       "id": "tipo-I829076",
@@ -7603,6 +7653,31 @@
       ],
       "status": "未審查/公開",
       "scrapedAt": "2026-05-25T03:54:58.084Z"
+    },
+    {
+      "id": "tipo-I792216",
+      "title": "強化學習系統及訓練方法\nREINFORCEMENT LEARNING SYSTEM AND TRAINING METHOD",
+      "patentNumber": "I792216",
+      "filingDate": "2021-03-11",
+      "publicationDate": "2023-02-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I792216",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "彭宇劭",
+        "湯凱富",
+        "張智威"
+      ],
+      "abstract": "一種訓練方法，適用於具有一獎勵函數的一強化學習系統去訓練一強化學習模型，且包含：定義該獎勵函數的至少一獎勵條件；決定相對應於該至少一獎勵條件的至少一獎勵值範圍；藉由超參數最佳化演算法從該至少一獎勵值範圍中搜尋出至少一獎勵值；以及根據該至少一獎勵值訓練該強化學習模型。本揭示內容更提供一種強化學習系統用以執行該訓練方法。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-15T01:02:25.086Z"
     },
     {
       "id": "tipo-M637593",
@@ -8683,6 +8758,31 @@
       ],
       "status": "核准",
       "scrapedAt": "2026-05-25T03:54:06.305Z"
+    },
+    {
+      "id": "tipo-I754660",
+      "title": "訓練深層學習分類網路之系統和方法\nSYSTEM AND METHOD FOR TRAINING DEEP LEARNING CLASSIFICATION NETWORKS",
+      "patentNumber": "I754660",
+      "filingDate": "2017-08-14",
+      "publicationDate": "2022-02-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I754660",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "伊爾－哈米 莫斯塔法",
+        "杜憲治",
+        "李 正元"
+      ],
+      "abstract": "本揭露提供多種裝置及其製作方法，以及訓練深層學習機器的系統和方法。在一態樣中，候選單元（例如，圖像中的檢測邊界框或者輸入音訊特徵的音素）使用軟標示法來分類，其中在圖像的情況下，基於檢測邊界框與用於一或多個類別的一或多個真實邊界框的重疊處，至少一標記具有範圍介於0與1之間的可能數值。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-15T01:02:25.086Z"
     },
     {
       "id": "tipo-I754308",
@@ -15519,7 +15619,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-12T04:51:07.577Z",
+  "updatedAt": "2026-12-15T01:05:55.511Z",
   "sources": {
     "tipo": 4
   },
@@ -15697,5 +15797,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 483
+  "total": 487
 }
