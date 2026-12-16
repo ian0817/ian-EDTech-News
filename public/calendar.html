@@ -270,6 +270,9 @@
         allExams = data.exams;
         categories = data.categories;
         document.getElementById('updatedInfo').textContent = `資料更新時間：${data.lastUpdated}（${data.academicYear} 學年度）`;
+        if (Date.now() - new Date(data.lastUpdated) > 120 * 86400000) {
+          document.getElementById('updatedInfo').textContent += '　⚠ 超過 4 個月未更新，日期請以官方網站為準';
+        }
         renderFilters();
         renderExams();
       } catch (err) {

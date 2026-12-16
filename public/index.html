@@ -686,6 +686,18 @@
       .header { flex-wrap: wrap; }
       .nav { width: 100%; justify-content: center; }
     }
+      .latest { max-width: 1100px; margin: 0 auto; padding: 20px 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .latest.hidden, .back-home[hidden] { display: none; }
+    .latest-loading { color: #777; font-size: 13px; }
+    .topic { background: #111; border: 1px solid #222; border-radius: 10px; padding: 14px 16px; }
+    .topic-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .topic-head h3 { font-size: 15px; color: #4f9cf7; }
+    .topic-more { background: none; border: 0; color: #aaa; font-size: 13px; cursor: pointer; }
+    .topic-more:hover { color: #fff; }
+    .topic a { display: block; padding: 8px 0; border-top: 1px solid #1d1d1d; color: #ddd; font-size: 14px; line-height: 1.5; text-decoration: none; }
+    .topic a:hover { color: #4f9cf7; }
+    .topic a small { display: block; color: #777; font-size: 12px; }
+    .back-home { display: block; margin: 14px auto 0; background: none; border: 1px solid #2a2a2a; border-radius: 16px; padding: 6px 16px; color: #aaa; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -710,7 +722,7 @@
     <span class="tag" onclick="quickSearch('數位學習',this)">數位學習</span>
     <span class="tag" onclick="quickSearch('教育科技 EdTech',this)">EdTech</span>
     <span class="tag" onclick="quickSearch('AI 教育',this)">AI 教育</span>
-    <span class="tag" onclick="quickSearch('線上課程 平台',this)">線上課程</span>
+    <span class="tag" onclick="quickSearch('線上課程 教育',this)">線上課程</span>
     <span class="tag" onclick="quickSearch('教育部 數位',this)">教育政策</span>
     <span class="tag" onclick="quickSearch('自主學習',this)">自主學習</span>
     <span class="tag" onclick="quickSearch('教育 AI 生成式',this)">生成式 AI</span>
@@ -719,17 +731,8 @@
     <span class="tag award" onclick="quickSearch('教育 科技 獎項 得獎 創新',this)">EdTech 得獎</span>
   </div>
 
-  <!-- Welcome screen (shown before any search) -->
-  <div class="welcome" id="welcome">
-    <img src="/avatar.jpg" alt="Ian" class="welcome-avatar">
-    <h2>Hi, I'm <span>Ian</span></h2>
-    <p>歡迎來到我的教育科技新聞平台</p>
-    <p>AI 即時爬取 + 智慧摘要，掌握數位學習最新動態</p>
-    <div class="hint">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11l5-5 5 5"/><path d="M7 17l5-5 5 5"/></svg>
-      點擊上方標籤或輸入關鍵字開始探索
-    </div>
-  </div>
+  <!-- Latest news per trend -->
+  <div class="latest" id="latest"><div class="latest-loading">最新新聞載入中...</div></div>
 
   <!-- Editorial -->
   <div class="editorial" id="editorial">
@@ -760,6 +763,7 @@
     <div class="event-preview-grid" id="eventPreviewGrid"></div>
   </div>
 
+  <button class="back-home" id="backHome" hidden onclick="location.href='/'">← 回新聞首頁</button>
   <div class="status" id="status"></div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" style="display:none">找不到相關新聞</div>
@@ -778,7 +782,8 @@
     const grid = document.getElementById('grid');
     const status = document.getElementById('status');
     const empty = document.getElementById('empty');
-    const welcome = document.getElementById('welcome');
+    const latest = document.getElementById('latest');
+    const backHome = document.getElementById('backHome');
     const headerAvatar = document.getElementById('headerAvatar');
     const searchInput = document.getElementById('searchInput');
     const searchBtn = document.getElementById('searchBtn');
@@ -792,7 +797,7 @@
     searchInput.addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
 
     // Load all sections in parallel
-    Promise.all([loadEditorial(), loadExamPreview(), loadEventPreview()]);
+    Promise.all([loadLatest(), loadEditorial(), loadExamPreview(), loadEventPreview()]);
 
     async function loadEditorial() {
       try {
@@ -840,6 +845,29 @@
           <div class="editorial-history-toggle" onclick="openHistoryDialog()">▼ 查看過往評論</div>`;
       } catch (err) {
         editorialEl.innerHTML = `<div class="editorial-loading" style="color:#555;">評論載入失敗：${err.message}</div>`;
+      }
+    }
+
+    async function loadLatest() {
+      try {
+        const data = await fetch('/api/latest').then(r => r.json());
+        const topics = (data.topics || []).filter(t => t.articles.length);
+        if (!topics.length) throw new Error('empty');
+        latest.innerHTML = '';
+        topics.forEach(t => {
+          const box = document.createElement('section');
+          box.className = 'topic';
+          box.innerHTML = `<div class="topic-head"><h3>${esc(t.label)}</h3><button class="topic-more">more →</button></div>` +
+            t.articles.map(a => `<a href="${esc(a.link).replace(/"/g, '&quot;')}" target="_blank" rel="noopener">${esc(a.title)}<small>${esc(a.source)} ${formatDate(a.pubDate)}</small></a>`).join('');
+          box.querySelector('.topic-more').onclick = () => {
+            const tag = [...document.querySelectorAll('.tag')].find(el => el.textContent === t.label);
+            quickSearch(t.query, tag);
+            window.scrollTo(0, 0);
+          };
+          latest.appendChild(box);
+        });
+      } catch {
+        latest.innerHTML = '<div class="latest-loading">最新新聞暫時載不到，請點上方標籤查看</div>';
       }
     }
 
@@ -1078,7 +1106,8 @@
       empty.style.display = 'none';
 
       // Hide welcome + editorial + exam preview + event preview, show mini avatar
-      welcome.classList.add('hidden');
+      latest.classList.add('hidden');
+      backHome.hidden = false;
       editorialEl.classList.add('hidden');
       examPreview.classList.add('hidden');
       eventPreview.classList.add('hidden');

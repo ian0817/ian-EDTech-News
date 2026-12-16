@@ -1,154 +1,452 @@
 {
-  "lastUpdated": "2026-03-08",
-  "academicYear": "115",
+  "lastUpdated": "2026-12-16",
+  "academicYear": "116",
   "exams": [
     {
-      "id": "sat-115",
-      "name": "學科能力測驗（學測）",
-      "category": "college",
-      "icon": "graduation",
-      "dates": {
-        "registration": { "start": "2025-10-28", "end": "2025-11-11" },
-        "exam": { "start": "2026-01-17", "end": "2026-01-18" },
-        "results": "2026-02-25"
-      },
-      "officialUrl": "https://www.ceec.edu.tw",
-      "note": "115 學年度學科能力測驗"
-    },
-    {
-      "id": "ast-115",
-      "name": "分科測驗",
-      "category": "college",
-      "icon": "graduation",
-      "dates": {
-        "registration": { "start": "2026-05-06", "end": "2026-05-19" },
-        "exam": { "start": "2026-07-11", "end": "2026-07-12" },
-        "results": "2026-07-28"
-      },
-      "officialUrl": "https://www.ceec.edu.tw",
-      "note": "115 學年度分科測驗"
-    },
-    {
-      "id": "cap-115",
-      "name": "國中教育會考",
-      "category": "junior",
-      "icon": "school",
-      "dates": {
-        "exam": { "start": "2026-05-16", "end": "2026-05-17" },
-        "results": "2026-06-05"
-      },
-      "officialUrl": "https://cap.rcpet.edu.tw",
-      "note": "115 年國中教育會考"
-    },
-    {
-      "id": "tcte-115",
-      "name": "四技二專統一入學測驗（統測）",
-      "category": "vocational",
-      "icon": "tools",
-      "dates": {
-        "registration": { "start": "2025-12-01", "end": "2025-12-17" },
-        "exam": { "start": "2026-04-25", "end": "2026-04-26" },
-        "results": "2026-05-14"
-      },
-      "officialUrl": "https://www.tcte.edu.tw",
-      "note": "115 學年度四技二專統一入學測驗"
-    },
-    {
-      "id": "gept-elementary-2026s1",
-      "name": "全民英檢 — 初級初試",
-      "category": "english",
-      "icon": "language",
-      "dates": {
-        "registration": { "start": "2025-12-12", "end": "2026-01-06" },
-        "exam": { "start": "2026-03-15", "end": "2026-03-15" },
-        "results": "2026-04-10"
-      },
-      "officialUrl": "https://www.gept.org.tw",
-      "note": "2026 年第一次初級初試"
-    },
-    {
-      "id": "gept-intermediate-2026s1",
-      "name": "全民英檢 — 中級初試",
-      "category": "english",
-      "icon": "language",
-      "dates": {
-        "registration": { "start": "2025-12-26", "end": "2026-01-20" },
-        "exam": { "start": "2026-04-12", "end": "2026-04-12" },
-        "results": "2026-05-08"
-      },
-      "officialUrl": "https://www.gept.org.tw",
-      "note": "2026 年第一次中級初試"
-    },
-    {
-      "id": "gept-high-intermediate-2026s1",
-      "name": "全民英檢 — 中高級初試",
-      "category": "english",
-      "icon": "language",
-      "dates": {
-        "registration": { "start": "2026-03-06", "end": "2026-03-31" },
-        "exam": { "start": "2026-05-31", "end": "2026-05-31" },
-        "results": "2026-06-26"
-      },
-      "officialUrl": "https://www.gept.org.tw",
-      "note": "2026 年第一次中高級初試"
-    },
-    {
-      "id": "toeic-lr-202604",
-      "name": "多益聽力與閱讀測驗",
-      "category": "english",
-      "icon": "language",
-      "dates": {
-        "registration": { "start": "2026-02-01", "end": "2026-03-10" },
-        "exam": { "start": "2026-04-19", "end": "2026-04-19" },
-        "results": "2026-05-11"
-      },
-      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
-      "note": "2026 年 4 月場次（多場次之一）"
-    },
-    {
-      "id": "toeic-lr-202605",
-      "name": "多益聽力與閱讀測驗",
-      "category": "english",
-      "icon": "language",
-      "dates": {
-        "registration": { "start": "2026-03-01", "end": "2026-04-07" },
-        "exam": { "start": "2026-05-17", "end": "2026-05-17" },
-        "results": "2026-06-08"
-      },
-      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
-      "note": "2026 年 5 月場次（多場次之一）"
-    },
-    {
-      "id": "englisten-115",
+      "id": "englisten-116-1",
       "name": "高中英語聽力測驗（第一次）",
       "category": "college",
       "icon": "headphones",
       "dates": {
-        "registration": { "start": "2025-09-02", "end": "2025-09-15" },
-        "exam": { "start": "2025-10-18", "end": "2025-10-18" },
-        "results": "2025-11-06"
+        "registration": {
+          "start": "2026-09-03",
+          "end": "2026-09-10"
+        },
+        "exam": {
+          "start": "2026-10-17",
+          "end": "2026-10-17"
+        },
+        "results": "2026-10-30"
       },
       "officialUrl": "https://ap.ceec.edu.tw/RegExam/ExamInfo/C2",
-      "note": "115 學年度高中英語聽力測驗第一次考試"
+      "note": "116 學年度高中英語聽力測驗第一次考試"
     },
     {
-      "id": "englisten2-115",
-      "name": "高中英語聯力測驗（第二次）",
+      "id": "englisten-116-2",
+      "name": "高中英語聽力測驗（第二次）",
       "category": "college",
       "icon": "headphones",
       "dates": {
-        "registration": { "start": "2025-11-11", "end": "2025-11-24" },
-        "exam": { "start": "2025-12-13", "end": "2025-12-13" },
-        "results": "2026-01-02"
+        "registration": {
+          "start": "2026-11-04",
+          "end": "2026-11-10"
+        },
+        "exam": {
+          "start": "2026-12-12",
+          "end": "2026-12-12"
+        },
+        "results": "2026-12-24"
       },
       "officialUrl": "https://ap.ceec.edu.tw/RegExam/ExamInfo/C2",
-      "note": "115 學年度高中英語聽力測驗第二次考試"
+      "note": "116 學年度高中英語聽力測驗第二次考試"
+    },
+    {
+      "id": "sat-116",
+      "name": "學科能力測驗（學測）",
+      "category": "college",
+      "icon": "graduation",
+      "dates": {
+        "registration": {
+          "start": "2026-10-27",
+          "end": "2026-11-10"
+        },
+        "exam": {
+          "start": "2027-01-22",
+          "end": "2027-01-24"
+        },
+        "results": "2027-02-25"
+      },
+      "officialUrl": "https://www.ceec.edu.tw",
+      "note": "116 學年度學科能力測驗"
+    },
+    {
+      "id": "ast-116",
+      "name": "分科測驗",
+      "category": "college",
+      "icon": "graduation",
+      "dates": {
+        "registration": {
+          "start": "2027-06-03",
+          "end": "2027-06-15"
+        },
+        "exam": {
+          "start": "2027-07-10",
+          "end": "2027-07-11"
+        },
+        "results": "2027-07-29"
+      },
+      "officialUrl": "https://www.ceec.edu.tw",
+      "note": "116 學年度分科測驗"
+    },
+    {
+      "id": "cap-116",
+      "name": "國中教育會考",
+      "category": "junior",
+      "icon": "school",
+      "dates": {
+        "registration": {
+          "start": "2027-03-04",
+          "end": "2027-03-06"
+        },
+        "exam": {
+          "start": "2027-05-15",
+          "end": "2027-05-16"
+        },
+        "results": "2027-06-04"
+      },
+      "officialUrl": "https://cap.rcpet.edu.tw",
+      "note": "116 年國中教育會考"
+    },
+    {
+      "id": "tcte-116",
+      "name": "四技二專統一入學測驗（統測）",
+      "category": "vocational",
+      "icon": "tools",
+      "dates": {
+        "registration": {
+          "start": "2026-12-09",
+          "end": "2026-12-21"
+        },
+        "exam": {
+          "start": "2027-04-24",
+          "end": "2027-04-25"
+        },
+        "results": "2027-05-13"
+      },
+      "officialUrl": "https://www.tcte.edu.tw",
+      "note": "116 學年度四技二專統一入學測驗"
+    },
+    {
+      "id": "gept-elementary-2027-1",
+      "name": "全民英檢 — 初級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-10-05",
+          "end": "2026-11-20"
+        },
+        "exam": {
+          "start": "2027-01-09",
+          "end": "2027-01-09"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 1 次初級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-intermediate-2027-1",
+      "name": "全民英檢 — 中級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-10-20",
+          "end": "2026-11-23"
+        },
+        "exam": {
+          "start": "2027-01-30",
+          "end": "2027-01-30"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 1 次中級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-intermediate-2027-2",
+      "name": "全民英檢 — 中級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-02-01",
+          "end": "2027-03-12"
+        },
+        "exam": {
+          "start": "2027-05-08",
+          "end": "2027-05-08"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 2 次中級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-high-intermediate-2027-1",
+      "name": "全民英檢 — 中高級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-02-22",
+          "end": "2027-03-29"
+        },
+        "exam": {
+          "start": "2027-05-22",
+          "end": "2027-05-22"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 1 次中高級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-elementary-2027-2",
+      "name": "全民英檢 — 初級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-03-15",
+          "end": "2027-04-29"
+        },
+        "exam": {
+          "start": "2027-06-13",
+          "end": "2027-06-13"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 2 次初級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-intermediate-2027-3",
+      "name": "全民英檢 — 中級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-05-10",
+          "end": "2027-06-14"
+        },
+        "exam": {
+          "start": "2027-08-14",
+          "end": "2027-08-14"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 3 次中級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-high-intermediate-2027-2",
+      "name": "全民英檢 — 中高級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-06-01",
+          "end": "2027-07-26"
+        },
+        "exam": {
+          "start": "2027-09-25",
+          "end": "2027-09-25"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 2 次中高級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-elementary-2027-3",
+      "name": "全民英檢 — 初級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-07-05",
+          "end": "2027-09-01"
+        },
+        "exam": {
+          "start": "2027-10-30",
+          "end": "2027-10-30"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 3 次初級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "gept-intermediate-2027-4",
+      "name": "全民英檢 — 中級聽讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-07-26",
+          "end": "2027-09-14"
+        },
+        "exam": {
+          "start": "2027-11-06",
+          "end": "2027-11-06"
+        }
+      },
+      "officialUrl": "https://www.gept.org.tw",
+      "note": "2027 年第 4 次中級聽讀測驗（成績公布日請見官網）"
+    },
+    {
+      "id": "toeic-lr-2026-12-20",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-10-30",
+          "end": "2026-12-04"
+        },
+        "exam": {
+          "start": "2026-12-20",
+          "end": "2026-12-20"
+        },
+        "results": "2027-01-05"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2026 年 12 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-01-31",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-11-20",
+          "end": "2027-01-15"
+        },
+        "exam": {
+          "start": "2027-01-31",
+          "end": "2027-01-31"
+        },
+        "results": "2027-02-19"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 1 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-02-21",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-12-11",
+          "end": "2027-02-05"
+        },
+        "exam": {
+          "start": "2027-02-21",
+          "end": "2027-02-21"
+        },
+        "results": "2027-03-08"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 2 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-03-07",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2026-12-25",
+          "end": "2027-02-19"
+        },
+        "exam": {
+          "start": "2027-03-07",
+          "end": "2027-03-07"
+        },
+        "results": "2027-03-19"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 3 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-03-28",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-01-15",
+          "end": "2027-03-12"
+        },
+        "exam": {
+          "start": "2027-03-28",
+          "end": "2027-03-28"
+        },
+        "results": "2027-04-13"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 3 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-04-18",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-02-03",
+          "end": "2027-04-02"
+        },
+        "exam": {
+          "start": "2027-04-18",
+          "end": "2027-04-18"
+        },
+        "results": "2027-05-03"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 4 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-05-30",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-03-19",
+          "end": "2027-05-14"
+        },
+        "exam": {
+          "start": "2027-05-30",
+          "end": "2027-05-30"
+        },
+        "results": "2027-06-14"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 5 月場次"
+    },
+    {
+      "id": "toeic-lr-2027-06-27",
+      "name": "多益聽力與閱讀測驗",
+      "category": "english",
+      "icon": "language",
+      "dates": {
+        "registration": {
+          "start": "2027-04-16",
+          "end": "2027-06-11"
+        },
+        "exam": {
+          "start": "2027-06-27",
+          "end": "2027-06-27"
+        },
+        "results": "2027-07-09"
+      },
+      "officialUrl": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/",
+      "note": "2027 年 6 月場次"
     }
   ],
   "categories": {
-    "college": { "label": "大學入學", "color": "#4f9cf7" },
-    "junior": { "label": "國中升學", "color": "#f7854f" },
-    "vocational": { "label": "技職升學", "color": "#9c4ff7" },
-    "english": { "label": "英語檢定", "color": "#4ff79c" }
+    "college": {
+      "label": "大學入學",
+      "color": "#4f9cf7"
+    },
+    "junior": {
+      "label": "國中升學",
+      "color": "#f7854f"
+    },
+    "vocational": {
+      "label": "技職升學",
+      "color": "#9c4ff7"
+    },
+    "english": {
+      "label": "英語檢定",
+      "color": "#4ff79c"
+    }
   }
 }

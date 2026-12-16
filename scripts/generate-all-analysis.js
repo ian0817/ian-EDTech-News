@@ -61,7 +61,7 @@ async function main() {
     const user = `標題：${title}\n專利類型：${p.patentType || '發明'}\n發明人：${(p.inventors || []).join('、')}\n摘要：${(p.abstract || '').substring(0, 600)}`;
 
     try {
-      const raw = await callGroq(SYSTEM, user, { temperature: 0.4, maxTokens: 1100, model: 'llama-3.1-8b-instant' });
+      const raw = await callGroq(SYSTEM, user, { temperature: 0.4, maxTokens: 1100, model: 'openai/gpt-oss-20b' });
       const match = raw.match(/\{[\s\S]*\}/);
       if (!match) throw new Error('No JSON in response');
       const obj = JSON.parse(match[0]);

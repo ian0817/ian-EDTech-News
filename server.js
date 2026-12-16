@@ -28,7 +28,11 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(trackPageView);
-app.use(express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
+app.use(express.static(path.join(__dirname, 'public'), {
+  maxAge: '7d',
+  // HTML 不長期快取，改版後使用者才看得到
+  setHeaders: (res, file) => { if (file.endsWith('.html')) res.setHeader('Cache-Control', 'no-cache'); },
+}));
 app.use(express.json());
 
 // Simple in-memory rate limiter for AI endpoints
@@ -66,6 +70,36 @@ app.get('/api/search', async (req, res) => {
   } catch (err) {
     res.json({ ok: false, error: err.message, articles: [] });
   }
+});
+
+// Latest news for each trend topic (homepage)
+const TOPICS = [
+  { label: '數位學習', query: '數位學習' },
+  { label: 'EdTech', query: '教育科技 EdTech' },
+  { label: 'AI 教育', query: 'AI 教育' },
+  { label: '線上課程', query: '線上課程 教育' },
+  { label: '教育政策', query: '教育部 數位' },
+  { label: '自主學習', query: '自主學習' },
+  { label: '生成式 AI', query: '教育 AI 生成式' },
+  { label: '遠距教學', query: '遠距教學' },
+  { label: 'EdTech 得獎', query: '教育 科技 獎項 得獎 創新' },
+];
+let latestCache = null;
+app.get('/api/latest', async (req, res) => {
+  if (!latestCache || Date.now() - latestCache.at > 30 * 60 * 1000) {
+    const results = await Promise.all(TOPICS.map(t => searchNews(t.query).catch(() => [])));
+    const seen = new Set(); // 同一則新聞只出現在一個分類
+    const topics = TOPICS.map((t, i) => {
+      const articles = results[i].filter(a => !seen.has(a.title)).slice(0, 3);
+      articles.forEach(a => seen.add(a.title));
+      return { ...t, articles };
+    });
+    // 有空白分類代表抓取不完整，不快取
+    if (topics.some(t => !t.articles.length)) return res.json({ ok: true, topics });
+    latestCache = { at: Date.now(), topics };
+  }
+  res.set('Cache-Control', 'public, s-maxage=1800, stale-while-revalidate=3600');
+  res.json({ ok: true, topics: latestCache.topics });
 });
 
 // Fetch full article + summarize
@@ -429,50 +463,12 @@ app.post('/api/teach-assist', rateLimit(60000, 10), async (req, res) => {
   if (!apiKey) return res.json({ ok: false, error: 'API key not configured' });
 
   try {
-    const https = require('https');
-    const body = JSON.stringify({
-      model: 'llama-3.3-70b-versatile',
-      messages: [
-        {
-          role: 'system',
-          content: `你是一位專業的台灣教育科技助手，協助老師完成各種教學任務。
+    const { callGroq } = require('./lib/groq');
+    const result = await callGroq(`你是一位專業的台灣教育科技助手，協助老師完成各種教學任務。
 - 使用繁體中文
 - 回覆要實用、可直接使用
 - 格式清晰，善用條列和標題
-- 回覆控制在 400 字以內`
-        },
-        { role: 'user', content: prompt }
-      ],
-      temperature: 0.7,
-      max_tokens: 600,
-    });
-
-    const result = await new Promise((resolve, reject) => {
-      const url = new URL('https://api.groq.com/openai/v1/chat/completions');
-      const r = https.request({
-        hostname: url.hostname, path: url.pathname, method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${apiKey}`,
-          'Content-Length': Buffer.byteLength(body),
-        },
-        timeout: 30000,
-      }, (resp) => {
-        const chunks = [];
-        resp.on('data', c => chunks.push(c));
-        resp.on('end', () => {
-          const data = JSON.parse(Buffer.concat(chunks).toString('utf-8'));
-          if (data.choices && data.choices[0]) resolve(data.choices[0].message.content);
-          else reject(new Error(data.error?.message || 'Groq error'));
-        });
-        resp.on('error', reject);
-      });
-      r.on('error', reject);
-      r.on('timeout', () => { r.destroy(); reject(new Error('Timeout')); });
-      r.write(body);
-      r.end();
-    });
-
+- 回覆控制在 400 字以內`, prompt);
     res.json({ ok: true, result });
   } catch (err) {
     res.json({ ok: false, error: err.message });

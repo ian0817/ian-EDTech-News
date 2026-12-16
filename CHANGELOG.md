@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 (v1.10.0)
+
+- 考試行事曆：`data/exams.json` 是手動維護、停在 2026-03-08，已更新為 116 學年度／2027 年官方日期；超過 120 天未更新時頁面顯示提醒
+- 新聞首頁：新增 `/api/latest`，各趨勢顯示最新 3 則與 more
+- Groq `llama-3.3-70b-versatile` 下架，改用 `openai/gpt-oss-120b`，呼叫集中到 `lib/groq.js`
+- HTML 改為 `no-cache`
+
 ## 2026-10-20 (fix)
 
 ### 學術活動頁「即將到來」一直是空的
