@@ -1,6 +1,29 @@
 {
   "patents": [
     {
+      "id": "tipo-202649356",
+      "title": "人工智慧教學助理機器人",
+      "patentNumber": "202649356",
+      "filingDate": "2025-06-12",
+      "publicationDate": "2026-12-16",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^202649356",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "徐彬偉"
+      ],
+      "abstract": "一種人工智慧教學助理機器人，用以巡視課堂上之學生上課情形，並可佈達學校相關之事項與傳遞公文之人工智慧教學助理機器人，其包括殼體、控制單元、佈達單元與擷取單元，藉此，本發明藉由於殼體設置佈達單元與擷取單元之硬體設計，有效使用佈達單元接收佈達事項並公告周知，以及使用擷取單元擷取學生的影像與聲音而判定學生出席狀況與上課秩序，並相互傳遞公文，確實達到協助教師處理行政工作或監考工作，使教師們可以更專心地從事學問教授，以及可在學校內相互傳遞公文或攜帶獎勵之物品給該課堂上之學生，以鼓勵其認真向學之表現優勢。",
+      "classifications": [],
+      "matchedKeywords": [
+        "智慧教學"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核駁",
+      "scrapedAt": "2026-12-17T01:02:30.070Z"
+    },
+    {
       "id": "tipo-I948661",
       "title": "智能AI理財互動學習系統與方法\nARTIFICIAL INTELLIGENCE FINANCIAL MANAGEMENT INTERACTIVE LEARNING SYSTEM AND METHOD",
       "patentNumber": "I948661",
@@ -10405,6 +10428,30 @@
       "scrapedAt": "2026-05-25T03:54:16.039Z"
     },
     {
+      "id": "tipo-I709948",
+      "title": "用於呈現機器設備工作原理之教學系統\nTEACHING SYSTEM FOR PRESENTING WORKING PRINCIPLE OF MECHANICAL DEVICE",
+      "patentNumber": "I709948",
+      "filingDate": "2019-11-08",
+      "publicationDate": "2020-11-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I709948",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "楊智傑",
+        "沙燕"
+      ],
+      "abstract": "一種用於呈現機器設備工作原理之教學系統包含一機電裝置、一儲存模組、複數個條碼與一行動通信裝置。機電裝置係具有複數個機電工作區。儲存模組係儲存有複數個對應於機電工作區之教學多媒體資訊。條碼係分別對應地設置於機電工作區，且分別對應於教學多媒體資訊。行動通信裝置係用以擷取條碼中之一選取條碼進而播放選取條碼所對應的教學多媒體資訊。",
+      "classifications": [],
+      "matchedKeywords": [
+        "教學系統"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-17T01:02:00.650Z"
+    },
+    {
       "id": "tipo-I709869",
       "title": "用以在考試中安全發布內容之方法及系統\nMETHOD AND SYSTEM FOR SECURELY DISTRIBUTING CONTENT IN AN EXAMINATION",
       "patentNumber": "I709869",
@@ -11257,6 +11304,34 @@
       ],
       "status": "核駁",
       "scrapedAt": "2026-05-25T03:52:54.847Z"
+    },
+    {
+      "id": "tipo-I684442",
+      "title": "步態學習輔助系統及其應用方法",
+      "patentNumber": "I684442",
+      "filingDate": "2018-07-27",
+      "publicationDate": "2020-02-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I684442",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "游忠煌",
+        "王富正",
+        "陳博因",
+        "吳孝觀",
+        "林育佑",
+        "吳凱麟"
+      ],
+      "abstract": "本發明係提供一種步態學習輔助系統及其應用方法，該系統包含一主體、至少一動作偵測模組、一控制模組、至少一驅動模組以及至少一動力量測模組，該系統可藉由該至少一連動單元帶動使用者之骨盆區域、腰部後側薦椎區域、肢段遠端點或肌腹，以達到引導及誘發使用者自主學習步態之目的，此外，透過至少一動力量測模組搭配該控制模組及該至少一驅動模組，可於使用者接受跨步輔助的同時即時偵測該至少一連動單元之動力變化，並能即時回授至該控制模組並同步執行演算，以即時調整該系統之運作參數，進而能模擬復健治療師之復健手段。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習輔助"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-17T01:02:52.220Z"
     },
     {
       "id": "tipo-M590763",
@@ -15619,9 +15694,9 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:05:55.511Z",
+  "updatedAt": "2026-12-17T01:05:28.405Z",
   "sources": {
-    "tipo": 4
+    "tipo": 3
   },
   "months": [
     "2026-12",
@@ -15797,5 +15872,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 487
+  "total": 490
 }
