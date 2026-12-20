@@ -7820,6 +7820,29 @@
       "scrapedAt": "2026-06-13T01:02:17.334Z"
     },
     {
+      "id": "tipo-I788827",
+      "title": "情緒覺察輔助學習系統\nEMOTIONAL AWARENESS ASSISTED LEARNING SYSTEM",
+      "patentNumber": "I788827",
+      "filingDate": "2021-04-28",
+      "publicationDate": "2023-01-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I788827",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "黃聖方"
+      ],
+      "abstract": "本發明提供一種情緒覺察輔助學習系統輔助一受試者覺察自我的一情緒與提供自我的情緒對應的一行動對策，其包含複數事件圖卡、一記憶單元、一擷取單元、一處理單元、一顯示單元與一對策單元。擷取單元自該等事件圖卡擷取靜態圖提供給處理單元且處理單元執行一情緒覺察輔助學習應用程序以根據靜態圖執行對應的一腳本，讓受試者在靜態圖之人物選擇相關於情緒的一表情影像。處理單元將受試者已決定的表情影像擬合至靜態圖的人物。對策單元提供複數個行動對策，根據受試者已決定的表情影像，受試者能夠自該等行動對策獲得至少一個該等行動對策以應付情緒。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-20T02:45:36.299Z"
+    },
+    {
       "id": "tipo-I789234",
       "title": "學習效果評測系統\nSYSTEM FOR EVALUATING LEARNING EFFECT",
       "patentNumber": "I789234",
@@ -15694,9 +15717,9 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-17T01:05:28.405Z",
+  "updatedAt": "2026-12-20T04:30:43.092Z",
   "sources": {
-    "tipo": 3
+    "tipo": 1
   },
   "months": [
     "2026-12",
@@ -15872,5 +15895,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 490
+  "total": 491
 }
