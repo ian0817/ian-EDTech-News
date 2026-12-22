@@ -6748,6 +6748,33 @@
       "scrapedAt": "2026-05-25T03:54:40.915Z"
     },
     {
+      "id": "tipo-I832701",
+      "title": "具有叢集架構的聯邦式學習預約平台、預約系統及其預約方法\nA CLUSTER-BASED FEDERATED LEARNING BOOKING PLATFORM, A BOOKING SYSTEM AND A METHOD THEREOF",
+      "patentNumber": "I832701",
+      "filingDate": "2023-02-14",
+      "publicationDate": "2024-02-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I832701",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "詹寶珠",
+        "楊惟中",
+        "莊朝鈞",
+        "邱彥榕",
+        "王聿泰"
+      ],
+      "abstract": "本發明提出一種具有叢集架構的聯邦式學習預約平台、預約系統及其預約方法，其中，預約平台係供一第一使用端輸入一預約資訊進行訓練，包含: 一第二使用端，具有一數據集；及一訓練端，包含一主伺服器及一從伺服器，該從伺服器係經由該主伺服器指派運作，該主伺服器包含一服務伺服器，該從伺服器包含一備份主機，該服務伺服器係接收並依據該預約資訊與該備份主機及該第一使用端進行通訊，該備份主機係提供該第二使用端儲存該數據集，當第一使用端輸入預約資訊後，可使第一使用端與備份主機同步進行訓練，大幅提高訓練成功率。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習平台"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-22T01:00:42.553Z"
+    },
+    {
       "id": "tipo-M651610",
       "title": "外語文法答題檢核語言學習機\nLanguage learning machine with foreign language grammar answer check",
       "patentNumber": "M651610",
@@ -15743,7 +15770,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-21T01:05:29.889Z",
+  "updatedAt": "2026-12-22T01:05:57.028Z",
   "sources": {
     "tipo": 1
   },
@@ -15921,5 +15948,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 492
+  "total": 493
 }
