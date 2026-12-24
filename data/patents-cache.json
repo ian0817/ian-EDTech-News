@@ -6897,6 +6897,30 @@
       "scrapedAt": "2026-05-25T03:54:40.915Z"
     },
     {
+      "id": "tipo-M649850",
+      "title": "擴增實境之長者跌倒防治教學系統\nAugmented reality teaching system for elderly fall prevention and control",
+      "patentNumber": "M649850",
+      "filingDate": "2023-09-21",
+      "publicationDate": "2023-12-21",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M649850",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "無怡懋蘇米",
+        "陳牧言"
+      ],
+      "abstract": "本創作係有關於一種擴增實境之長者跌倒防治教學系統，係包含有場景圖片單元與電子裝置；場景圖片單元設有複數擴增實境(Augmented Reality,AR)之場景圖片；電子裝置包含有攝影單元、處理器、顯示單元以及資料儲存單元。其中，當執行下載於電子裝置之一APP後，顯示單元顯示場景選單供學習者選擇場景項目，之後再以攝影單元擷取場景圖片單元中對應所選擇之場景項目的場景圖片，經處理器依據攝影單元擷取的場景圖片，從資料儲存單元中提取對應的長者跌倒防治擴增實境影片，並且於顯示單元播放，供學習者能隨時、隨地進行長者跌倒防治的學習訓練，而不受限於時間與場地問題。",
+      "classifications": [],
+      "matchedKeywords": [
+        "教學系統"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-24T01:02:06.994Z"
+    },
+    {
       "id": "tipo-I826551",
       "title": "密封施工的判定系統、判定程式、判定方法及學習系統",
       "patentNumber": "I826551",
@@ -15770,7 +15794,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-22T01:05:57.028Z",
+  "updatedAt": "2026-12-24T01:05:45.134Z",
   "sources": {
     "tipo": 1
   },
@@ -15948,5 +15972,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 493
+  "total": 494
 }
