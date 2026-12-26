@@ -6969,6 +6969,31 @@
       "scrapedAt": "2026-05-25T03:51:58.900Z"
     },
     {
+      "id": "tipo-I824700",
+      "title": "自動化機器學習系統、方法及其電腦可讀媒介\nAN AUTOMATED MACHINE LEARNING SYSTEM, METHOD AND COMPUTER READABLE MEDIUM THEREOF",
+      "patentNumber": "I824700",
+      "filingDate": "2022-09-06",
+      "publicationDate": "2023-12-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I824700",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "林庭瑞",
+        "陳保清",
+        "陳冠元"
+      ],
+      "abstract": "本發明係一種自動化機器學習系統及其方法，主要針對機器學習程序，讓不同資料型態容易被擴充，且無須因類型不同額外開發新流程，亦即，要增加資料處理方式、模型演算法及評估方法時，透過新增字典彈性即可擴充，無須修改主要架構及程式，故能解決習知要客製化資料處理之需求，並可達到快速新增之目的。另外，本發明產生之部署包已包含推論服務的完整流程，自動將資料的前後處理與模型整合，使用者無須額外作處理，可以直接上線部署且以原始資料源進行推論。本發明復提供一種電腦可讀媒介，係用於執行本發明之方法。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-26T03:09:17.002Z"
+    },
+    {
       "id": "tipo-I824749",
       "title": "VR中控教學系統\nVR CENTRAL CONTROL SYSTEM",
       "patentNumber": "I824749",
@@ -15794,7 +15819,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:05:45.134Z",
+  "updatedAt": "2026-12-26T06:31:45.422Z",
   "sources": {
     "tipo": 1
   },
@@ -15972,5 +15997,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 494
+  "total": 495
 }
