@@ -6847,6 +6847,31 @@
       "scrapedAt": "2026-05-25T03:51:58.900Z"
     },
     {
+      "id": "tipo-I829558",
+      "title": "保護資料摘要的聯邦學習系統及其方法\nFEDRATED LEARNING SYSTEM AND METHOD PROTECTING DATA DIGEST",
+      "patentNumber": "I829558",
+      "filingDate": "2023-03-17",
+      "publicationDate": "2024-01-11",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I829558",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "許之凡",
+        "陳維超",
+        "張明清"
+      ],
+      "abstract": "保護資料摘要的聯邦學習方法包括：協調裝置發送通用模型至多個客戶裝置，每個客戶裝置依據原始資料產生編碼特徵並執行訓練程序，訓練程序包括：「更新通用模型以產生客戶模型，當收到摘要請求時，選擇至少二編碼特徵、至少二標籤計算特徵加權和及標籤加權和，將摘要與客戶模型的更新參數送至協調裝置，摘要包括特徵加權和與雜訊的總和及標籤加權和」，以及協調裝置執行下列步驟：「判斷客戶裝置中的缺席客戶及出席客戶，依據通用模型及缺席客戶產生替代模型，依據出席客戶的客戶模型及替代模型產生聚合模型，訓練聚合模型以更新通用模型」。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-30T01:02:27.770Z"
+    },
+    {
       "id": "tipo-I828687",
       "title": "控制裝置、控制系統、控制方法、記錄媒體及機械學習裝置\nCONTROL DEVICE, CONTROL SYSTEM, CONTROL METHOD, RECORDING MEDIUM AND MACHINE LEARNING DEVICE",
       "patentNumber": "I828687",
@@ -15819,7 +15844,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-26T06:31:45.422Z",
+  "updatedAt": "2026-12-30T01:06:07.562Z",
   "sources": {
     "tipo": 1
   },
@@ -15997,5 +16022,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 495
+  "total": 496
 }
