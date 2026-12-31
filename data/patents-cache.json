@@ -5267,6 +5267,30 @@
       "scrapedAt": "2026-05-25T03:53:33.375Z"
     },
     {
+      "id": "tipo-I875012",
+      "title": "用於標記影像內物件的方法、機器學習訓練資料生成裝置以及機器學習系統\nMETHOD FOR MARKING OBJECTS IN IMAGES, DEVICE FOR GENERATING MACHINE LEARNING TRAINING DATA, AND MACHINE LEARNING SYSTEM",
+      "patentNumber": "I875012",
+      "filingDate": "2023-05-31",
+      "publicationDate": "2025-03-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I875012",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "胡珅菡",
+        "林俊佑"
+      ],
+      "abstract": "本發明提供一種用於標記影像內物件的方法、機器學習訓練資料生成裝置以及機器學習系統。所述方法是將原始影像以及標記目標物件的邊界框進行相同的影像處理。再根據原本的邊界框的形變的狀態，以新的邊界框包圍。最後將新的邊界框與處理後影像合併，產生合併影像。透過上述方法產生的合併影像不僅可以增加訓練資料的多樣性，還能有效地標記目標物件，從而增加辨識模組的辨識力。",
+      "classifications": [],
+      "matchedKeywords": [
+        "學習系統"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2026-12-31T01:02:30.368Z"
+    },
+    {
       "id": "tipo-M667418",
       "title": "課程重修推薦裝置\nCourse retaking recommendation device",
       "patentNumber": "M667418",
@@ -15844,7 +15868,7 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-30T01:06:07.562Z",
+  "updatedAt": "2026-12-31T01:06:08.388Z",
   "sources": {
     "tipo": 1
   },
@@ -16022,5 +16046,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 496
+  "total": 497
 }
