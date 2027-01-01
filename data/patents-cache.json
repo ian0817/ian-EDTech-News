@@ -1,6 +1,53 @@
 {
   "patents": [
     {
+      "id": "tipo-202701701",
+      "title": "多感官互動式智慧教學與陪伴平台",
+      "patentNumber": "202701701",
+      "filingDate": "2025-06-25",
+      "publicationDate": "2027-01-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^202701701",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "蔡曜隆"
+      ],
+      "abstract": "本發明係關於一種多感官互動式智慧教學與陪伴平台，其包含一多模態感知模組、一智慧教學模組、一情感陪伴模組、一記憶模組及一分析模組。多模態感知模組用以擷取一使用者之複數感知數據。智慧教學模組用以依據複數感知數據進行教材難度之動態調整與內容重組。情感陪伴模組用以依據複數感知數據，透過一虛擬角色或一實體機器人提供與該使用者的情感互動。記憶模組用以儲存並管理使用者之個人化學習軌跡、情緒紀錄及健康資訊，並透過加密技術與權限控管管理存取。分析模組用以對記憶模組之數據執行多模態融合與情感分析。",
+      "classifications": [],
+      "matchedKeywords": [
+        "智慧教學"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "未審查/公開",
+      "scrapedAt": "2027-01-01T03:06:38.983Z"
+    },
+    {
+      "id": "tipo-M691412",
+      "title": "自適應學習之銷售話術生成系統",
+      "patentNumber": "M691412",
+      "filingDate": "2026-07-03",
+      "publicationDate": "2027-01-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M691412",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "黃自康",
+        "夏佩君"
+      ],
+      "abstract": "本創作揭露一種自適應學習之銷售話術生成系統，其對欲推銷目標客戶購買之推薦商品以成交率模型計算成交預測分數，並在分析客戶資料、商品特性、成交預測分數、及銷售人員特性等資訊，以生成推薦商品的銷售話術後，基於客戶回饋銷售話術的成交結果更新客戶資料、模型的參數權重、銷售話術模板的策略等級等資訊，並且，在模型迭代更新後，根據更新後的資料執行前述各步驟並生成新的銷售話術，提供給銷售人員向目標客戶繼續進行推銷。",
+      "classifications": [],
+      "matchedKeywords": [
+        "自適應學習"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2027-01-01T05:34:26.820Z"
+    },
+    {
       "id": "tipo-M691160",
       "title": "具師徒協作架構之雙語教學專業實踐追蹤系統",
       "patentNumber": "M691160",
@@ -50,6 +97,61 @@
       "scrapedAt": "2026-12-17T01:02:30.070Z"
     },
     {
+      "id": "tipo-I948886",
+      "title": "基於生成式人工智慧之互動式評量與動態題庫生成系統\nINTERACTIVE ASSESSMENT AND DYNAMIC QUESTION BANK GENERATION SYSTEM BASED ON GENERATIVE ARTIFICIAL INTELLIGENCE",
+      "patentNumber": "I948886",
+      "filingDate": "2026-06-25",
+      "publicationDate": "2026-12-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I948886",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "姜琇森",
+        "林大傑",
+        "劉欣憲",
+        "廖家樂",
+        "許庭瑄",
+        "洪鈺青"
+      ],
+      "abstract": "本發明係有關於一種基於生成式人工智慧之互動式評量與動態題庫生成系統，係主要由一概念建構模組將一特定領域的知識進行概念式建構，以建立一關聯知識庫，再由一生成式動態題目模組讀取該關聯知識庫，以自動生成與更新情境化測驗題目，繼由一多人連線互動模組提供複數使用者進行遊戲化學習與即時作答，續由一評量暨分析模組即時收集使用者的作答數據並產生視覺化圖表，據此，藉由本發明之系統設計俾達到有效提升使用者學習動機，降低題庫維護的人力成本，及提供精準的個別化學習回饋與決策輔助數據等效果。",
+      "classifications": [],
+      "matchedKeywords": [
+        "數位學習"
+      ],
+      "categories": [
+        "考試評測"
+      ],
+      "status": "核准",
+      "scrapedAt": "2027-01-01T01:04:08.829Z"
+    },
+    {
+      "id": "tipo-I948873",
+      "title": "基於遷移式學習的非侵入式血糖感測系統\nTRANSFER LEARNING-BASED NON-INVASIVE BLOOD SUGAR SENSING SYSTEM",
+      "patentNumber": "I948873",
+      "filingDate": "2026-05-08",
+      "publicationDate": "2026-12-01",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^I948873",
+      "source": "TIPO",
+      "patentType": "發明",
+      "inventors": [
+        "羅裕龍",
+        "游濟華",
+        "廖晨育",
+        "郭書翰",
+        "洪偉竣"
+      ],
+      "abstract": "本發明揭示基於遷移式學習的非侵入式血糖感測系統，其中，光學測量裝置由體外循環裝置驅動之仿體樣本讀取仿體光學資訊，並由資料採集模組據以產生仿體資料；訓練模組根據仿體資料及活體資料使深度學習模型實施遷移式學習策略，獲得血糖感測模型；預測模組根據該血糖感測模型及實時血糖光學資訊執行推論，以輸出血糖預測值；藉由遷移式學習策略，透過學習仿體資料中的關鍵血糖光學特徵，使血糖感測系統得縮小微調階段所需的活體資料規模，有助於臨床上針對個人進行快速模型訓練，實現客製化血糖感測模型。",
+      "classifications": [],
+      "matchedKeywords": [
+        "自適應學習"
+      ],
+      "categories": [
+        "學習"
+      ],
+      "status": "核准",
+      "scrapedAt": "2027-01-01T05:34:26.822Z"
+    },
+    {
       "id": "tipo-I948661",
       "title": "智能AI理財互動學習系統與方法\nARTIFICIAL INTELLIGENCE FINANCIAL MANAGEMENT INTERACTIVE LEARNING SYSTEM AND METHOD",
       "patentNumber": "I948661",
@@ -71,6 +173,52 @@
       ],
       "status": "核准",
       "scrapedAt": "2026-12-01T01:02:16.831Z"
+    },
+    {
+      "id": "tipo-M689969",
+      "title": "英文教材自動化生成系統",
+      "patentNumber": "M689969",
+      "filingDate": "2026-07-21",
+      "publicationDate": "2026-11-21",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M689969",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "王冠程"
+      ],
+      "abstract": "本創作有關一種英文教材自動化生成系統，包含：輸入處理模組，用以接收多模態原始資料；語意分析模組，與輸入處理模組訊號連接，以自多模態原始資料中提取英文關鍵詞，並產生語意分析結果；場景渲染模組，與語意分析模組訊號連接，以生成沉浸式學習場景；互動教材生成模組，分別與場景渲染模組、以及語意分析模組訊號連接，以生成教學資料；反饋模組，與互動教材生成模組訊號連接，以接收、識別及比對練習資料，以取得學習分數；以及學習進度追蹤模組，與反饋模組訊號連接，以接收並統計學習分數，以取得學習進度。",
+      "classifications": [],
+      "matchedKeywords": [
+        "數位學習"
+      ],
+      "categories": [
+        "教學"
+      ],
+      "status": "核准",
+      "scrapedAt": "2027-01-01T01:04:08.836Z"
+    },
+    {
+      "id": "tipo-M689973",
+      "title": "具備多模態人工智慧路由與知識點矩陣分析之校務管理系統\nA SCHOOL MANAGEMENT SYSTEM WITH MULTIMODAL AI ROUTING AND KNOWLEDGE POINT MATRIX ANALYSIS",
+      "patentNumber": "M689973",
+      "filingDate": "2026-07-22",
+      "publicationDate": "2026-11-21",
+      "url": "https://tiponet.tipo.gov.tw/twpat3/twpatc/twpatkm?@@0.0^M689973",
+      "source": "TIPO",
+      "patentType": "新型",
+      "inventors": [
+        "王冠程"
+      ],
+      "abstract": "一種多模態人工智慧路由與知識點矩陣分析之校務管理系統，其包含：一工作模組，包含一情境感知與會話模塊及一知識點掌握度矩陣轉譯模塊，其中該情境感知與會話模塊及該知識點掌握度矩陣轉譯模塊互為資訊連接；及一生成模組，資訊連接於該工作模組；當該情境感知與會話模塊與該知識點掌握度矩陣轉譯模塊接收一綜合指令訊號，該情境感知與會話模塊輸出通訊訊號至該生成模組，該知識點掌握度矩陣轉譯模塊運算並輸出學習評估訊號至該生成模組，該生成模組輸出學習評估與會話資訊。",
+      "classifications": [],
+      "matchedKeywords": [
+        "教育科技"
+      ],
+      "categories": [
+        "校務"
+      ],
+      "status": "核准",
+      "scrapedAt": "2027-01-01T01:04:17.460Z"
     },
     {
       "id": "tipo-M690016",
@@ -15868,11 +16016,12 @@
       "scrapedAt": "2026-05-25T03:53:08.310Z"
     }
   ],
-  "updatedAt": "2026-12-31T01:06:08.388Z",
+  "updatedAt": "2027-01-01T05:35:04.994Z",
   "sources": {
-    "tipo": 1
+    "tipo": 6
   },
   "months": [
+    "2027-01",
     "2026-12",
     "2026-11",
     "2026-10",
@@ -16046,5 +16195,5 @@
     "2001-10",
     "2000-11"
   ],
-  "total": 497
+  "total": 503
 }
